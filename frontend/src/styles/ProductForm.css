@@ -1,0 +1,38 @@
+.product-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    max-width: 500px;
+    margin: 2rem auto;
+    animation: slideIn 0.6s ease;
+}
+
+.product-form h2 {
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.product-form input,
+.product-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.6rem 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.product-form button {
+    width: 100%;
+    padding: 0.9rem;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.product-form button:hover {
+    background: var(--primary-hover);
+}
